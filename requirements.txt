@@ -1,0 +1,7 @@
+aiogram>=3
+python-dotenv
+aiohttp
+google-auth
+fastapi
+uvicorn
+pydantic
